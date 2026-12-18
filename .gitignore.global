@@ -9,3 +9,7 @@ _build
 a.out
 
 *.o
+
+**/.claude/settings.local.json
+
+**/.claude/.cc-writes/
