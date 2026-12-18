@@ -34,7 +34,7 @@
     tool = ediff
     guitool = ediff
     submodule = log
-        algorithm = patience
+    algorithm = patience
 
 [difftool "ediff"]
     cmd = ~/bin/ediff.sh $LOCAL $REMOTE $MERGED
@@ -51,3 +51,6 @@
 
 [init]
     defaultBranch = master
+
+[log]
+    follow = true
