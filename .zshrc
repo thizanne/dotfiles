@@ -127,8 +127,8 @@ alias irc='ssh -4 thibault@corail.pmp6.fr -t "tmux a; zsh"'
 # Start X on login in TTY 1
 [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && exec startx
 
-# autojump
-source /etc/profile.d/autojump.sh
+# zoxide
+eval "$(zoxide init zsh)"
 
 # Antialiasing for swing applications
 export _JAVA_OPTIONS="-Dawt.useSystemAAFontSettings=on -Dswing.aatext=true"
