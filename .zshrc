@@ -122,7 +122,7 @@ alias irc='ssh -4 thibault@corail.pmp6.fr -t "tmux a; zsh"'
 [[ ! -r ~/.opam/opam-init/init.zsh ]] || source ~/.opam/opam-init/init.zsh # > /dev/null 2> /dev/null
 
 # Gem configuration
-PATH="$(ruby -e 'print Gem.user_dir')/bin:$PATH"
+# PATH="$(ruby -e 'print Gem.user_dir')/bin:$PATH"
 
 # Start X on login in TTY 1
 [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && exec startx
