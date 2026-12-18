@@ -12,7 +12,8 @@
  '(company-idle-delay 0.3)
  '(custom-enabled-themes '(solarized))
  '(custom-safe-themes
-   '("48d34b6afe72407ca494387c8bea495bb2deee96bd88516f302db1f11e1810a1"
+   '("26e2e6cad9ec59b694a75f8e1f8e377174c4175d6f8d7829c343d4e6b45460e4"
+     "48d34b6afe72407ca494387c8bea495bb2deee96bd88516f302db1f11e1810a1"
      "7fea145741b3ca719ae45e6533ad1f49b2a43bf199d9afaee5b6135fd9e6f9b8"
      "55c81b8ddb2b6c3fa502b1ff79fa8fed6affe362447d5e72388c7d160a2879d0"
      "7f1d414afda803f3244c6fb4c2c64bea44dac040ed3731ec9d75275b9e831fe5"
